@@ -131,33 +131,6 @@ Three models were evaluated:
 
 ---
 
-# 🏗 Project Structure
-
-```
-sentiment-analysis-phobert
-
-data/
-
-src/
-data.py
-preprocess.py
-train.py
-baseline.py
-baseline_tfidf.py
-predict.py
-
-checkpoints/
-best_model/
-
-main.py
-baseline_main.py
-baseline_tfidf_main.py
-gradio_app.py
-
-README.md
-```
-
----
 
 # ⚙️ Installation
 
@@ -281,8 +254,4 @@ Possible improvements:
 * Deploy model as API
 * Deploy web app online
 
----
 
-# 👨‍💻 Author
-
-Vietnamese Sentiment Analysis Project
